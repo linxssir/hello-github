@@ -16,6 +16,8 @@ int main(void)
     print_greeting(2);
     print_greeting(3);
     print_greeting(4);
+    print_greeting(5);
+    print_greeting(6);
     printf("---\n");
     printf("Done from VS Code.\n");
     return 0;
