@@ -12,7 +12,10 @@ static void print_greeting(int times)
 
 int main(void)
 {
+    print_greeting(1);
+    print_greeting(2);
     print_greeting(3);
+    print_greeting(4);
     printf("---\n");
     printf("Done from VS Code.\n");
     return 0;
