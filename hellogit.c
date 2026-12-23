@@ -3,8 +3,15 @@
 
 #include <stdio.h>
 
+static void print_greeting(int times)
+{
+    for (int i = 1; i <= times; ++i) {
+        printf("Hello, GitHub! #%d\n", i);
+    }
+}
+
 int main(void)
 {
-    printf("Hello, GitHub!\n");
+    print_greeting(3);
     return 0;
 }
