@@ -13,5 +13,7 @@ static void print_greeting(int times)
 int main(void)
 {
     print_greeting(3);
+    printf("---\n");
+    printf("Done from VS Code.\n");
     return 0;
 }
