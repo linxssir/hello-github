@@ -7,7 +7,6 @@
 *.gif binary
 *.ico binary
 *.pdf binary
-*.zip filter=lfs diff=lfs merge=lfs -text
 *.gz binary
 *.7z binary
 *.woff binary
@@ -16,16 +15,12 @@
 *.otf binary
 *.mp3 binary
 *.mp4 binary
+# Large / binary assets tracked with Git LFS.
+*.pptx filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
 *.xlsx filter=lfs diff=lfs merge=lfs -text
 *.docx filter=lfs diff=lfs merge=lfs -text
-*.pptx binary
-*.psb filter=lfs diff=lfs merge=lfs -text
-track filter=lfs diff=lfs merge=lfs -text
-assets/** filter=lfs diff=lfs merge=lfs -text
-*.aigit filter=lfs diff=lfs merge=lfs -text
-lfs filter=lfs diff=lfs merge=lfs -text
-*.pptxgit filter=lfs diff=lfs merge=lfs -text
-*.bingit filter=lfs diff=lfs merge=lfs -text
 *.psd filter=lfs diff=lfs merge=lfs -text
+*.psb filter=lfs diff=lfs merge=lfs -text
 *.bin filter=lfs diff=lfs merge=lfs -text
-*.pptx filter=lfs diff=lfs merge=lfs -text
+assets/** filter=lfs diff=lfs merge=lfs -text
